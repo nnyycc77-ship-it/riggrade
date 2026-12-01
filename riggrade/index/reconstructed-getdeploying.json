@@ -8,7 +8,7 @@
  "chip_families": {
   "chip:a100": {
    "label": "chip family (form and memory not stated by the source)",
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "mixes": "The source does not state the form or the memory size; this figure mixes a100-sxm-80, a100-pcie-80 and a100-pcie-40 in whatever shares the source's offerings had that week.",
    "rule": "Never a peer class, never spliced into one, never used for a grade, a bar, a reference, a consistency rule or a performance-adjusted price.",
    "source_name": "nvidia-a100",
@@ -444,12 +444,20 @@
      "offering_count": 163,
      "provider_count": 44,
      "provider_median_price": 1.995
+    },
+    "2026-11-30": {
+     "max_price": 8.09,
+     "median_price": 2.035,
+     "min_price": 0.8,
+     "offering_count": 157,
+     "provider_count": 41,
+     "provider_median_price": 1.99
     }
    }
   },
   "chip:h100": {
    "label": "chip family (form and memory not stated by the source)",
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "mixes": "The source does not state the form (SXM or PCIe); this figure mixes h100-sxm-80 and h100-pcie-80 in whatever shares the source's offerings had that week.",
    "rule": "Never a peer class, never spliced into one, never used for a grade, a bar, a reference, a consistency rule or a performance-adjusted price.",
    "source_name": "nvidia-h100",
@@ -885,13 +893,21 @@
      "offering_count": 133,
      "provider_count": 46,
      "provider_median_price": 3.91
+    },
+    "2026-11-30": {
+     "max_price": 12.29,
+     "median_price": 4.0781,
+     "min_price": 1.8,
+     "offering_count": 132,
+     "provider_count": 46,
+     "provider_median_price": 3.97
     }
    }
   }
  },
  "classes": {
   "h200-sxm-141": {
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "source_name": "nvidia-h200",
    "weeks": {
     "2025-10-27": {
@@ -1349,11 +1365,19 @@
      "offering_count": 111,
      "provider_count": 41,
      "provider_median_price": 4.84
+    },
+    "2026-11-30": {
+     "max_price": 13.78,
+     "median_price": 5.0,
+     "min_price": 2.75,
+     "offering_count": 117,
+     "provider_count": 42,
+     "provider_median_price": 4.705
     }
    }
   },
   "l40s-48": {
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "source_name": "nvidia-l40s",
    "weeks": {
     "2025-10-27": {
@@ -1811,11 +1835,19 @@
      "offering_count": 113,
      "provider_count": 37,
      "provider_median_price": 1.65
+    },
+    "2026-11-30": {
+     "max_price": 7.5772,
+     "median_price": 1.9106,
+     "min_price": 0.5,
+     "offering_count": 94,
+     "provider_count": 33,
+     "provider_median_price": 1.65
     }
    }
   },
   "rtx3090-24": {
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "source_name": "nvidia-rtx-3090",
    "weeks": {
     "2025-10-27": {
@@ -2273,11 +2305,19 @@
      "offering_count": 30,
      "provider_count": 9,
      "provider_median_price": 0.2
+    },
+    "2026-11-30": {
+     "max_price": 0.5,
+     "median_price": 0.2,
+     "min_price": 0.1,
+     "offering_count": 32,
+     "provider_count": 9,
+     "provider_median_price": 0.2275
     }
    }
   },
   "rtx4090-24": {
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "source_name": "nvidia-rtx-4090",
    "weeks": {
     "2025-10-27": {
@@ -2735,11 +2775,19 @@
      "offering_count": 39,
      "provider_count": 15,
      "provider_median_price": 0.4525
+    },
+    "2026-11-30": {
+     "max_price": 2.22,
+     "median_price": 0.456,
+     "min_price": 0.15,
+     "offering_count": 55,
+     "provider_count": 17,
+     "provider_median_price": 0.456
     }
    }
   },
   "rtx5090-32": {
-   "latest_week": "2026-11-23",
+   "latest_week": "2026-11-30",
    "source_name": "nvidia-rtx-5090",
    "weeks": {
     "2025-10-27": {
@@ -3197,6 +3245,14 @@
      "offering_count": 45,
      "provider_count": 17,
      "provider_median_price": 0.715
+    },
+    "2026-11-30": {
+     "max_price": 2.52,
+     "median_price": 0.725,
+     "min_price": 0.29,
+     "offering_count": 60,
+     "provider_count": 19,
+     "provider_median_price": 0.72
     }
    }
   }
@@ -3558,21 +3614,420 @@
     "provider_median_price": 3.97
    },
    "week": "2026-11-16"
+  },
+  {
+   "class": "h200-sxm-141",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 13.78,
+    "median_price": 4.59,
+    "min_price": 2.09,
+    "offering_count": 106,
+    "provider_count": 35,
+    "provider_median_price": 4.74
+   },
+   "source_now_states": {
+    "max_price": 13.78,
+    "median_price": 5.0,
+    "min_price": 2.09,
+    "offering_count": 100,
+    "provider_count": 35,
+    "provider_median_price": 5.0
+   },
+   "week": "2026-11-09"
+  },
+  {
+   "class": "h200-sxm-141",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 13.78,
+    "median_price": 4.75,
+    "min_price": 2.09,
+    "offering_count": 97,
+    "provider_count": 34,
+    "provider_median_price": 4.9725
+   },
+   "source_now_states": {
+    "max_price": 13.78,
+    "median_price": 4.895,
+    "min_price": 2.09,
+    "offering_count": 101,
+    "provider_count": 37,
+    "provider_median_price": 4.9
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "class": "h200-sxm-141",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 13.78,
+    "median_price": 4.895,
+    "min_price": 2.09,
+    "offering_count": 111,
+    "provider_count": 41,
+    "provider_median_price": 4.84
+   },
+   "source_now_states": {
+    "max_price": 13.78,
+    "median_price": 5.0,
+    "min_price": 2.84,
+    "offering_count": 108,
+    "provider_count": 40,
+    "provider_median_price": 4.875
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "class": "l40s-48",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 7.5772,
+    "median_price": 1.8,
+    "min_price": 0.38,
+    "offering_count": 87,
+    "provider_count": 32,
+    "provider_median_price": 1.643
+   },
+   "source_now_states": {
+    "max_price": 7.5772,
+    "median_price": 1.8,
+    "min_price": 0.38,
+    "offering_count": 88,
+    "provider_count": 32,
+    "provider_median_price": 1.643
+   },
+   "week": "2026-11-09"
+  },
+  {
+   "class": "l40s-48",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 7.5772,
+    "median_price": 1.8211,
+    "min_price": 0.76,
+    "offering_count": 93,
+    "provider_count": 33,
+    "provider_median_price": 1.685
+   },
+   "source_now_states": {
+    "max_price": 7.5772,
+    "median_price": 1.8,
+    "min_price": 0.45,
+    "offering_count": 117,
+    "provider_count": 38,
+    "provider_median_price": 1.625
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "class": "l40s-48",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 7.5772,
+    "median_price": 1.671,
+    "min_price": 0.38,
+    "offering_count": 113,
+    "provider_count": 37,
+    "provider_median_price": 1.65
+   },
+   "source_now_states": {
+    "max_price": 7.5772,
+    "median_price": 1.8,
+    "min_price": 0.38,
+    "offering_count": 111,
+    "provider_count": 37,
+    "provider_median_price": 1.65
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "class": "rtx3090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 0.572,
+    "median_price": 0.2,
+    "min_price": 0.1,
+    "offering_count": 22,
+    "provider_count": 7,
+    "provider_median_price": 0.22
+   },
+   "source_now_states": {
+    "max_price": 0.6,
+    "median_price": 0.22,
+    "min_price": 0.1,
+    "offering_count": 25,
+    "provider_count": 7,
+    "provider_median_price": 0.22
+   },
+   "week": "2026-11-09"
+  },
+  {
+   "class": "rtx3090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 0.5,
+    "median_price": 0.22,
+    "min_price": 0.1,
+    "offering_count": 29,
+    "provider_count": 9,
+    "provider_median_price": 0.235
+   },
+   "source_now_states": {
+    "max_price": 0.5,
+    "median_price": 0.22,
+    "min_price": 0.1,
+    "offering_count": 28,
+    "provider_count": 9,
+    "provider_median_price": 0.235
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "class": "rtx3090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 0.42,
+    "median_price": 0.2,
+    "min_price": 0.1,
+    "offering_count": 30,
+    "provider_count": 9,
+    "provider_median_price": 0.2
+   },
+   "source_now_states": {
+    "max_price": 0.5,
+    "median_price": 0.2,
+    "min_price": 0.1,
+    "offering_count": 30,
+    "provider_count": 8,
+    "provider_median_price": 0.2138
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "class": "rtx4090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.22,
+    "median_price": 0.5,
+    "min_price": 0.26,
+    "offering_count": 46,
+    "provider_count": 17,
+    "provider_median_price": 0.49
+   },
+   "source_now_states": {
+    "max_price": 2.22,
+    "median_price": 0.456,
+    "min_price": 0.33,
+    "offering_count": 46,
+    "provider_count": 15,
+    "provider_median_price": 0.456
+   },
+   "week": "2026-11-09"
+  },
+  {
+   "class": "rtx4090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.22,
+    "median_price": 0.453,
+    "min_price": 0.33,
+    "offering_count": 46,
+    "provider_count": 16,
+    "provider_median_price": 0.448
+   },
+   "source_now_states": {
+    "max_price": 2.22,
+    "median_price": 0.456,
+    "min_price": 0.33,
+    "offering_count": 44,
+    "provider_count": 16,
+    "provider_median_price": 0.453
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "class": "rtx4090-24",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.22,
+    "median_price": 0.456,
+    "min_price": 0.33,
+    "offering_count": 39,
+    "provider_count": 15,
+    "provider_median_price": 0.4525
+   },
+   "source_now_states": {
+    "max_price": 2.22,
+    "median_price": 0.456,
+    "min_price": 0.15,
+    "offering_count": 43,
+    "provider_count": 16,
+    "provider_median_price": 0.48
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "class": "rtx5090-32",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.52,
+    "median_price": 0.75,
+    "min_price": 0.35,
+    "offering_count": 57,
+    "provider_count": 17,
+    "provider_median_price": 0.72
+   },
+   "source_now_states": {
+    "max_price": 2.52,
+    "median_price": 0.7455,
+    "min_price": 0.35,
+    "offering_count": 54,
+    "provider_count": 18,
+    "provider_median_price": 0.72
+   },
+   "week": "2026-11-09"
+  },
+  {
+   "class": "rtx5090-32",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.52,
+    "median_price": 0.72,
+    "min_price": 0.35,
+    "offering_count": 57,
+    "provider_count": 18,
+    "provider_median_price": 0.72
+   },
+   "source_now_states": {
+    "max_price": 2.52,
+    "median_price": 0.72,
+    "min_price": 0.35,
+    "offering_count": 57,
+    "provider_count": 18,
+    "provider_median_price": 0.715
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "class": "rtx5090-32",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 2.52,
+    "median_price": 0.72,
+    "min_price": 0.35,
+    "offering_count": 45,
+    "provider_count": 17,
+    "provider_median_price": 0.715
+   },
+   "source_now_states": {
+    "max_price": 2.52,
+    "median_price": 0.72,
+    "min_price": 0.29,
+    "offering_count": 55,
+    "provider_count": 17,
+    "provider_median_price": 0.715
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "chip_family": "chip:a100",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 8.16,
+    "median_price": 2.0238,
+    "min_price": 0.42,
+    "offering_count": 162,
+    "provider_count": 43,
+    "provider_median_price": 1.99
+   },
+   "source_now_states": {
+    "max_price": 8.1125,
+    "median_price": 2.0538,
+    "min_price": 0.605,
+    "offering_count": 162,
+    "provider_count": 43,
+    "provider_median_price": 2.0
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "chip_family": "chip:a100",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 8.1125,
+    "median_price": 2.0713,
+    "min_price": 0.5,
+    "offering_count": 163,
+    "provider_count": 44,
+    "provider_median_price": 1.995
+   },
+   "source_now_states": {
+    "max_price": 8.09,
+    "median_price": 2.035,
+    "min_price": 0.59,
+    "offering_count": 173,
+    "provider_count": 44,
+    "provider_median_price": 1.995
+   },
+   "week": "2026-11-23"
+  },
+  {
+   "chip_family": "chip:h100",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 12.29,
+    "median_price": 4.0613,
+    "min_price": 1.8,
+    "offering_count": 124,
+    "provider_count": 45,
+    "provider_median_price": 3.91
+   },
+   "source_now_states": {
+    "max_price": 12.29,
+    "median_price": 4.0575,
+    "min_price": 1.8,
+    "offering_count": 120,
+    "provider_count": 46,
+    "provider_median_price": 3.97
+   },
+   "week": "2026-11-16"
+  },
+  {
+   "chip_family": "chip:h100",
+   "noticed_at": "2026-12-01T04:26:06Z",
+   "recorded": {
+    "max_price": 12.29,
+    "median_price": 4.09,
+    "min_price": 1.8,
+    "offering_count": 133,
+    "provider_count": 46,
+    "provider_median_price": 3.91
+   },
+   "source_now_states": {
+    "max_price": 12.29,
+    "median_price": 4.09,
+    "min_price": 1.8,
+    "offering_count": 137,
+    "provider_count": 47,
+    "provider_median_price": 3.95
+   },
+   "week": "2026-11-23"
   }
  ],
  "dropped_rows_by_source_name": {
   "amd-mi250": 13,
   "amd-mi300x": 53,
   "amd-mi325x": 40,
-  "amd-mi350x": 2,
+  "amd-mi350x": 3,
   "amd-mi355x": 53,
   "amd-radeon-pro-v520": 53,
-  "amd-rx-7800-xt": 3,
-  "amd-rx-7900-xt": 3,
-  "amd-rx-7900-xtx": 3,
-  "amd-rx-9060-xt": 3,
-  "amd-rx-9070-xt": 3,
-  "intel-gaudi2": 22,
+  "amd-rx-7800-xt": 4,
+  "amd-rx-7900-xt": 4,
+  "amd-rx-7900-xtx": 4,
+  "amd-rx-9060-xt": 4,
+  "amd-rx-9070-xt": 4,
+  "intel-gaudi2": 23,
   "nvidia-a10": 53,
   "nvidia-a100": 53,
   "nvidia-a10g": 53,
@@ -3588,7 +4043,7 @@
   "nvidia-b200": 53,
   "nvidia-b300": 53,
   "nvidia-gb200": 53,
-  "nvidia-gb300": 19,
+  "nvidia-gb300": 20,
   "nvidia-gh200": 53,
   "nvidia-gt710": 39,
   "nvidia-gt730": 39,
@@ -3601,26 +4056,26 @@
   "nvidia-gtx-1650": 53,
   "nvidia-gtx-1660": 53,
   "nvidia-gtx-1660-super": 53,
-  "nvidia-gtx-1660-ti": 3,
+  "nvidia-gtx-1660-ti": 4,
   "nvidia-h100": 53,
   "nvidia-k620": 39,
   "nvidia-k80": 53,
-  "nvidia-l20": 2,
+  "nvidia-l20": 3,
   "nvidia-l4": 53,
   "nvidia-l40": 53,
   "nvidia-m4000": 53,
   "nvidia-m60": 53,
   "nvidia-p100": 53,
-  "nvidia-p1000": 10,
+  "nvidia-p1000": 9,
   "nvidia-p2000": 4,
   "nvidia-p4": 53,
   "nvidia-p40": 53,
   "nvidia-p4000": 53,
   "nvidia-p5000": 53,
-  "nvidia-p600": 10,
+  "nvidia-p600": 9,
   "nvidia-p6000": 53,
   "nvidia-p620": 39,
-  "nvidia-rtx-2000-ada": 19,
+  "nvidia-rtx-2000-ada": 20,
   "nvidia-rtx-2060": 53,
   "nvidia-rtx-2060-super": 38,
   "nvidia-rtx-2070": 53,
@@ -3634,19 +4089,19 @@
   "nvidia-rtx-3080": 53,
   "nvidia-rtx-3080-ti": 53,
   "nvidia-rtx-3090-ti": 53,
-  "nvidia-rtx-4000": 14,
+  "nvidia-rtx-4000": 15,
   "nvidia-rtx-4000-ada": 53,
-  "nvidia-rtx-4000-sff-ada": 14,
+  "nvidia-rtx-4000-sff-ada": 15,
   "nvidia-rtx-4060": 51,
   "nvidia-rtx-4060-ti": 53,
   "nvidia-rtx-4070": 53,
   "nvidia-rtx-4070-ti": 53,
   "nvidia-rtx-4070-ti-super": 53,
   "nvidia-rtx-4080": 53,
-  "nvidia-rtx-4500-ada": 20,
+  "nvidia-rtx-4500-ada": 22,
   "nvidia-rtx-5000": 53,
-  "nvidia-rtx-5000-ada": 44,
-  "nvidia-rtx-5050": 3,
+  "nvidia-rtx-5000-ada": 45,
+  "nvidia-rtx-5050": 4,
   "nvidia-rtx-5060": 53,
   "nvidia-rtx-5060-ti": 53,
   "nvidia-rtx-5070": 53,
@@ -3655,13 +4110,14 @@
   "nvidia-rtx-5880-ada": 36,
   "nvidia-rtx-6000": 53,
   "nvidia-rtx-6000-ada": 53,
-  "nvidia-rtx-pro-4000": 45,
-  "nvidia-rtx-pro-4000-sff": 3,
-  "nvidia-rtx-pro-4500": 37,
-  "nvidia-rtx-pro-5000": 39,
+  "nvidia-rtx-pro-2000": 2,
+  "nvidia-rtx-pro-4000": 46,
+  "nvidia-rtx-pro-4000-sff": 4,
+  "nvidia-rtx-pro-4500": 38,
+  "nvidia-rtx-pro-5000": 40,
   "nvidia-rtx-pro-6000": 53,
-  "nvidia-rtx-pro-6000d": 23,
-  "nvidia-t1000": 10,
+  "nvidia-rtx-pro-6000d": 24,
+  "nvidia-t1000": 9,
   "nvidia-t4": 53,
   "nvidia-t4g": 53,
   "nvidia-t600": 3,
@@ -3699,6 +4155,14 @@
    "sha256": "c765ec8d1954349870a936d59159f50d17c280d495ce9dc2979d5363be8b002e",
    "source_last_snapshot": "2026-11-23",
    "source_latest_week": "2026-11-23",
+   "url": "https://getdeploying.com/dataset/gpu-prices/weekly.json"
+  },
+  {
+   "bytes": 4327779,
+   "retrieved_at": "2026-12-01T04:26:06Z",
+   "sha256": "5edc7505d05cc935c10d389dc0bc5a2b493fa89d18a15db57241766853918e1e",
+   "source_last_snapshot": "2026-11-30",
+   "source_latest_week": "2026-11-30",
    "url": "https://getdeploying.com/dataset/gpu-prices/weekly.json"
   }
  ],
