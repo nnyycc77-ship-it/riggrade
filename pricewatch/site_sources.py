@@ -554,8 +554,12 @@ def main(argv=None):
     def nri():
         try:
             data = fetch(URLS["nri"])
+            # FEMA has answered this address with a page instead of the zip (3 Dec 2026): that is as
+            # unusable as a refusal, so it takes the same route to the hosted layer.
+            require(zipfile.is_zipfile(io.BytesIO(data)),
+                    f"{URLS['nri']}: not a zip ({len(data)} bytes, starts {data[:15]!r})")
         except SystemExit as exc:
-            sys.stdout.write(f"nri: download refused ({exc}); trying the hosted layer\n")
+            sys.stdout.write(f"nri: download unusable ({exc}); trying the hosted layer\n")
             rows, header, meta = fetch_nri_service()
             write_csv(out / "nri_counties.csv", header, rows)
             blob = json.dumps(rows).encode()

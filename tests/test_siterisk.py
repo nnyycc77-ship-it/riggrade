@@ -252,6 +252,37 @@ class FetcherRunTests(unittest.TestCase):
         finally:
             ss.fetch, ss.excel_sheets = saved
 
+    def test_a_page_in_place_of_the_risk_index_zip_takes_the_hosted_layer(self):
+        # 3 Dec 2026: FEMA answered the download address with a body that is not a zip. The fetch did
+        # not fail, so the fallback never ran and the zip reader stopped the source.
+        import tempfile as tf
+
+        def fake_fetch(url, timeout=120):
+            if url == ss.URLS["nri"]:
+                return b"<!DOCTYPE html><html>moved</html>"
+            ss.fail(f"{url}: refused")
+
+        layer_rows = [["48453", "TX", "Travis", "Relatively High", "Very Low", "Relatively High"]]
+        saved = ss.fetch, ss.fetch_nri_service
+        ss.fetch = fake_fetch
+        ss.fetch_nri_service = lambda: (layer_rows, ["fips", "state", "county", "risk", "sovi", "resl"],
+                                        {"via": "hosted layer", "owner": "FEMA AGOL", "layer": "NRI_Counties_Prod"})
+        try:
+            with tf.TemporaryDirectory() as d:
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out), self.assertRaises(SystemExit) as cm:
+                    ss.main(["--out", d])
+                kept = json.loads(Path(d, "SOURCES.json").read_text())
+                self.assertEqual(kept["nri"]["via"], "hosted layer")
+                self.assertEqual(kept["nri"]["rows"], 1)
+                self.assertTrue(Path(d, "nri_counties.csv").exists())
+                self.assertIn("not a zip (33 bytes, starts b'<!DOCTYPE html>')", out.getvalue())
+                self.assertIn("trying the hosted layer", out.getvalue())
+                self.assertNotIn("nri: FAILED", out.getvalue())
+                self.assertIn("3 of 4 sources failed", str(cm.exception))  # the three EIA sources refused
+        finally:
+            ss.fetch, ss.fetch_nri_service = saved
+
 
 class HostedLayerTests(unittest.TestCase):
     def answers(self, owner="Federal Emergency Management Agency (FEMA)", n=3005, page=1000):
